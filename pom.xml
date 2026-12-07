@@ -1,0 +1,6 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-parent</artifactId><version>3.4.13</version></parent>
+  <groupId>cl.reparatech</groupId><artifactId>reparatech-suite</artifactId><version>1.0.0</version>
+  <properties><java.version>17</java.version></properties>
+  <packaging>pom</packaging><modules><module>infraestructura</module><module>microservicios/postventa</module><module>microservicios/identidad</module><module>microservicios/prestaciones</module><module>microservicios/clasificacion</module><module>microservicios/equipos</module><module>microservicios/publicaciones</module><module>microservicios/piezas</module><module>microservicios/trabajos</module><module>microservicios/especialistas</module><module>microservicios/personas</module><module>microservicios/cuentas</module><module>microservicios/transacciones</module><module>microservicios/tarifas</module><module>microservicios/estadisticas</module></modules></project>
